@@ -1,19 +1,51 @@
-# 💬 Chatbot template
+# HDFC Mutual Fund FAQ Assistant (Facts-Only)
 
-A simple Streamlit app that shows how to build a chatbot using OpenAI's GPT-3.5.
+## Overview
+This project is a facts-only FAQ assistant for mutual fund schemes under HDFC Mutual Fund. It answers factual queries such as expense ratio, exit load, minimum SIP, lock-in (ELSS), riskometer, benchmark, and regulatory concepts using only official sources.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://chatbot-template.streamlit.app/)
+⚠️ The assistant does NOT provide investment advice.
 
-### How to run it on your own machine
+---
 
-1. Install the requirements
+## Scope
+- **Product Context:** Groww
+- **AMC:** HDFC Mutual Fund
+- **Schemes Covered:**
+  - HDFC Flexi Cap Fund
+  - HDFC Mid Cap Fund
+  - HDFC Small Cap Fund
+  - HDFC Balanced Advantage Fund
+  - HDFC Tax Saver Fund (ELSS)
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+---
 
-2. Run the app
+## Features
+- Facts-only Q&A (≤3 sentences per response)
+- Source citation included in every answer
+- Refusal of opinion/advice-based queries
+- Lightweight RAG (retrieval from curated dataset)
+- Fallback mechanism if LLM fails
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+---
+
+## Example Queries
+- Minimum SIP for HDFC Mid Cap Fund
+- Lock-in period for ELSS
+- What is riskometer?
+- SEBI guidelines for mutual funds
+
+---
+
+## Tech Stack
+- Python
+- Streamlit (UI)
+- Groq API (LLaMA3 model)
+- Rule-based retrieval (RAG)
+
+---
+
+## Setup Instructions
+
+### 1. Install dependencies
+```bash
+pip install streamlit groq
